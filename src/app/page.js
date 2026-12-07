@@ -678,8 +678,8 @@ export default function Home() {
                   <ul>
                     <li>Velocidad máxima interna: <strong>10 km/h</strong>.</li>
                     <li>Unidades con antigüedad máxima de 5 años (Diésel en zona operativa).</li>
-                    <li>SOAT, Revisión Técnica, extintor UL/FM y bitácora de pre-uso.</li>
-                    <li>Licencia vigente (mín. 2 años), Manejo Defensivo y récord MTC.</li>
+                    <li>SOAT, Seguro de responsabilidad civil de la unidad, Revisión Técnica, <strong>extintor UL</strong> y bitácora de pre-uso.</li>
+                    <li>Conductor: Licencia vigente (mín. 2 años), Manejo Defensivo, <strong>Inducción de Riesgo Operacional (Curso EIN)</strong> y récord MTC.</li>
                   </ul>
                 </div>
 

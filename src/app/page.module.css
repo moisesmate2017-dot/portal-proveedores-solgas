@@ -22,7 +22,7 @@
 }
 
 .navContainer {
-  max-width: 1180px;
+  max-width: 1360px;
   margin: 0 auto;
   padding: 0 24px;
   height: 74px;
@@ -112,7 +112,7 @@
 }
 
 .heroContainer {
-  max-width: 1180px;
+  max-width: 1360px;
   margin: 0 auto;
   position: relative;
   z-index: 2;
@@ -139,7 +139,7 @@
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.6px;
-  max-width: 720px;
+  max-width: 100%;
   margin-bottom: 18px;
 }
 
@@ -151,7 +151,7 @@
   font-size: 16.5px;
   line-height: 1.65;
   color: #DCE5F5;
-  max-width: 680px;
+  max-width: 100%;
   margin-bottom: 30px;
   font-weight: 400;
 }
@@ -208,13 +208,13 @@
 }
 
 .sectionContainer {
-  max-width: 1180px;
+  max-width: 1360px;
   margin: 0 auto;
 }
 
 .sectionHeader {
   margin-bottom: 42px;
-  max-width: 680px;
+  max-width: 100%;
 }
 
 .sectionTag {
@@ -532,7 +532,7 @@
 }
 
 .footerGrid {
-  max-width: 1180px;
+  max-width: 1360px;
   margin: 0 auto 36px;
   display: grid;
   grid-template-columns: 1.4fr 1fr 1.2fr;
@@ -578,7 +578,7 @@
 }
 
 .footerBottom {
-  max-width: 1180px;
+  max-width: 1360px;
   margin: 0 auto;
   padding-top: 20px;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
