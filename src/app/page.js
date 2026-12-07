@@ -266,7 +266,7 @@ export default function Home() {
                 controls
                 preload="metadata"
                 className={styles.videoPlayer}
-                poster="/fondo_solgas.jpg"
+                poster="/videos/testimoniales_poster.jpg"
               >
                 <source src="/videos/testimoniales.mp4" type="video/mp4" />
                 Tu navegador no soporta la reproducción de video HTML5.
