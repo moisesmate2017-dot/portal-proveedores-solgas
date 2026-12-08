@@ -104,9 +104,9 @@
 
 .heroTitle {
   font-size: clamp(34px, 4.2vw, 50px);
-  font-weight: 300;
+  font-weight: 700;
   line-height: 1.18;
-  letter-spacing: -0.3px;
+  letter-spacing: -0.4px;
   color: #FFFFFF;
   max-width: 100%;
   margin-bottom: 16px;
@@ -115,7 +115,7 @@
 .heroHighlightItalic {
   color: var(--solgas-orange);
   font-style: italic;
-  font-weight: 500;
+  font-weight: 700;
 }
 
 .heroAccentBar {
@@ -132,7 +132,7 @@
   color: #E2EBF8;
   max-width: 100%;
   margin-bottom: 32px;
-  font-weight: 300;
+  font-weight: 400;
 }
 
 .heroActions {
