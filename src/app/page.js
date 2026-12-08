@@ -410,7 +410,7 @@ export default function Home() {
           <div>
             <h4 className={styles.footerTitle}>Contacto Institucional</h4>
             <ul className={styles.footerList}>
-              <li>Av. República de Panamá 3505, Piso 11, San Isidro, Lima</li>
+              <li>Calle Carpaccio 250, Piso 7 (Int. 701), San Borja, Lima</li>
               <li>Central Telefónica: (01) 613-3333</li>
               <li>
                 Mesa de Partes Proveedores:{' '}
@@ -744,7 +744,7 @@ export default function Home() {
 
               <div className={styles.miniInfoBox}>
                 <h4>Sede Central Solgas S.A.</h4>
-                <p>Av. República de Panamá 3505, Piso 11, San Isidro, Lima - Perú · Central Telefónica: <strong>(01) 613-3333</strong></p>
+                <p>Calle Carpaccio 250, Piso 7 (Int. 701), San Borja, Lima - Perú · Central Telefónica: <strong>(01) 613-3333</strong></p>
               </div>
             </div>
 
