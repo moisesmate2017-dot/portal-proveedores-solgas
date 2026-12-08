@@ -61,49 +61,43 @@ export default function Home() {
         </div>
       </header>
 
-      {/* 2. HERO CORPORATIVO */}
+      {/* 2. HERO CORPORATIVO SOLGAS */}
       <section id="inicio" className={styles.heroSection}>
-        <svg className={styles.heroDecorSvg} viewBox="0 0 500 500" fill="none" aria-hidden="true">
-          <circle cx="260" cy="240" r="215" stroke="#FF7900" strokeWidth="18" />
-          <circle cx="290" cy="210" r="180" stroke="#FFFFFF" strokeWidth="12" />
-        </svg>
-
         <div className={styles.heroContainer}>
-          <span className={styles.heroEyebrow}>Solgas · Grupo Abastible</span>
           <h1 className={styles.heroTitle}>
-            Portal de <span className={styles.heroHighlight}>Proveedores</span> Solgas
+            <span className={styles.heroHighlightItalic}>Portal</span> de Proveedores Solgas
           </h1>
+          <div className={styles.heroAccentBar} />
+
           <p className={styles.heroSubtitle}>
-            Trabajamos con proveedores comprometidos con la calidad, la seguridad, la ética y la excelencia operativa. Encuentra aquí la información necesaria para incorporarte a nuestra red y gestionar tus procesos con claridad.
+            Trabajamos con proveedores comprometidos con la calidad, la seguridad, la ética y la excelencia operativa.
           </p>
 
           <div className={styles.heroActions}>
             <button
               type="button"
-              className={styles.heroBtnPrimary}
+              className={styles.heroBtnOrange}
               onClick={() => setActiveModal('nuevo')}
             >
               ¿Quieres ser proveedor Solgas?
-              <span aria-hidden="true">→</span>
             </button>
             <button
               type="button"
-              className={styles.heroBtnSecondary}
+              className={styles.heroBtnOrange}
               onClick={() => setActiveModal('pago')}
             >
-              Ya eres proveedor · Proceso de pago
+              ¿Ya eres proveedor? Proceso de pago
             </button>
           </div>
         </div>
       </section>
 
-      {/* 3. MÓDULOS EN CUADRANTES (REFERENCIA CORPORATIVA ALICORP) */}
+      {/* 3. MÓDULOS EN CUADRANTES (RECUADROS NARANJAS · LÍNEA SOLGAS.COM.PE) */}
       <section id="servicios" className={styles.quadrantsSection}>
         <div className={styles.sectionContainer}>
-          <div className={styles.sectionHeader}>
-            <span className={styles.sectionTag}>Servicios e Información</span>
-            <h2 className={styles.sectionTitle}>¿Cómo podemos ayudarte?</h2>
-            <p className={styles.sectionDesc}>
+          <div className={styles.sectionHeaderCentered}>
+            <h2 className={styles.sectionTitleGray}>¿Cómo podemos ayudarte?</h2>
+            <p className={styles.sectionSubtitleBlue}>
               Selecciona el módulo que necesitas consultar para acceder al detalle del proceso y descargar las guías oficiales de Solgas.
             </p>
           </div>
@@ -112,13 +106,13 @@ export default function Home() {
             {/* CUADRANTE 1: ¿QUIERES SER PROVEEDOR SOLGAS? */}
             <button
               type="button"
-              className={`${styles.quadrantCard} ${styles.accentOrange}`}
+              className={styles.quadrantCard}
               onClick={() => setActiveModal('nuevo')}
             >
               <div>
                 <div className={styles.quadrantTopRow}>
                   <div className={styles.quadrantIconBox}>
-                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
                       <circle cx="9" cy="7" r="4" />
                       <line x1="19" y1="8" x2="19" y2="14" />
@@ -132,22 +126,14 @@ export default function Home() {
                 <p className={styles.quadrantSummary}>
                   Conoce los pasos para certificarte mediante homologación Achilles, registrarte en nuestra plataforma Se Negocia y cumplir las normas de ingreso a nuestras plantas.
                 </p>
-
-                <div className={styles.quadrantHighlights}>
-                  <span className={styles.quadrantChip}>Homologación Achilles</span>
-                  <span className={styles.quadrantChip}>Plataforma Se Negocia</span>
-                  <span className={styles.quadrantChip}>Manual de Plantas</span>
-                </div>
               </div>
 
               <div className={styles.quadrantFooter}>
-                <span className={styles.quadrantCtaText}>
-                  Ver requisitos y guías <span aria-hidden="true">→</span>
-                </span>
+                <span className={styles.quadrantCtaPill}>Ver requisitos y guías</span>
               </div>
             </button>
 
-            {/* CUADRANTE 2: YA ERES PROVEEDOR, CONOCE EL PROCESO DE PAGO */}
+            {/* CUADRANTE 2: ¿YA ERES PROVEEDOR? CONOCE EL PROCESO DE PAGO */}
             <button
               type="button"
               className={styles.quadrantCard}
@@ -156,7 +142,7 @@ export default function Home() {
               <div>
                 <div className={styles.quadrantTopRow}>
                   <div className={styles.quadrantIconBox}>
-                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                       <rect x="2" y="5" width="20" height="14" rx="2" />
                       <line x1="2" y1="10" x2="22" y2="10" />
                     </svg>
@@ -164,26 +150,18 @@ export default function Home() {
                   <span className={styles.quadrantNumber}>02 · Proveedores Activos</span>
                 </div>
 
-                <h3 className={styles.quadrantTitle}>Ya eres proveedor, conoce el proceso de pago</h3>
+                <h3 className={styles.quadrantTitle}>¿Ya eres proveedor? Conoce el proceso de pago</h3>
                 <p className={styles.quadrantSummary}>
                   Presenta tus documentos de pago (OC, HE y factura) a través de nuestro buzón oficial de mesa de partes y descarga el calendario de fechas de pago.
                 </p>
-
-                <div className={styles.quadrantHighlights}>
-                  <span className={styles.quadrantChip}>Envío de OC, HE y Factura</span>
-                  <span className={styles.quadrantChip}>Mesa de Partes</span>
-                  <span className={styles.quadrantChip}>Calendario de Pagos</span>
-                </div>
               </div>
 
               <div className={styles.quadrantFooter}>
-                <span className={styles.quadrantCtaText}>
-                  Ver proceso de pago <span aria-hidden="true">→</span>
-                </span>
+                <span className={styles.quadrantCtaPill}>Ver proceso de pago</span>
               </div>
             </button>
 
-            {/* CUADRANTE 3: INGRESO SEGURO A PLANTAS */}
+            {/* CUADRANTE 3: INGRESO A NUESTRAS PLANTAS */}
             <button
               type="button"
               className={styles.quadrantCard}
@@ -192,7 +170,7 @@ export default function Home() {
               <div>
                 <div className={styles.quadrantTopRow}>
                   <div className={styles.quadrantIconBox}>
-                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                       <polyline points="9 12 11 14 15 10" />
                     </svg>
@@ -204,31 +182,23 @@ export default function Home() {
                 <p className={styles.quadrantSummary}>
                   Revisa la matriz de controles de acceso, requisitos previos (SCTR, EMO, inducción y Pasaporte de Seguridad) y normas obligatorias para contratistas.
                 </p>
-
-                <div className={styles.quadrantHighlights}>
-                  <span className={styles.quadrantChip}>Matriz de Acceso</span>
-                  <span className={styles.quadrantChip}>EPP y Normas HSE</span>
-                  <span className={styles.quadrantChip}>Control Vehicular</span>
-                </div>
               </div>
 
               <div className={styles.quadrantFooter}>
-                <span className={styles.quadrantCtaText}>
-                  Consultar lineamientos <span aria-hidden="true">→</span>
-                </span>
+                <span className={styles.quadrantCtaPill}>Consultar lineamientos</span>
               </div>
             </button>
 
-            {/* CUADRANTE 4: CANALES OFICIALES DE ATENCIÓN */}
+            {/* CUADRANTE 4: CANALES OFICIALES DE CONTACTO */}
             <button
               type="button"
-              className={`${styles.quadrantCard} ${styles.accentOrange}`}
+              className={styles.quadrantCard}
               onClick={() => setActiveModal('contacto')}
             >
               <div>
                 <div className={styles.quadrantTopRow}>
                   <div className={styles.quadrantIconBox}>
-                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
                     </svg>
                   </div>
@@ -239,18 +209,10 @@ export default function Home() {
                 <p className={styles.quadrantSummary}>
                   Accede a los canales oficiales para envío de facturas, soporte de accesos en la plataforma Se Negocia y asistencia durante tu homologación en Achilles.
                 </p>
-
-                <div className={styles.quadrantHighlights}>
-                  <span className={styles.quadrantChip}>Mesa de Partes Pagos</span>
-                  <span className={styles.quadrantChip}>Soporte Se Negocia</span>
-                  <span className={styles.quadrantChip}>Soporte Achilles</span>
-                </div>
               </div>
 
               <div className={styles.quadrantFooter}>
-                <span className={styles.quadrantCtaText}>
-                  Ver canales de atención <span aria-hidden="true">→</span>
-                </span>
+                <span className={styles.quadrantCtaPill}>Ver canales de atención</span>
               </div>
             </button>
           </div>
@@ -260,6 +222,13 @@ export default function Home() {
       {/* 4. SECCIÓN TESTIMONIAL CORPORATIVA */}
       <section id="aliados" className={styles.videoSection}>
         <div className={styles.sectionContainer}>
+          <div className={styles.sectionHeaderCentered}>
+            <h2 className={styles.sectionTitleGray}>Construimos relaciones de largo plazo</h2>
+            <p className={styles.sectionSubtitleBlue}>
+              En Solgas valoramos el trabajo conjunto con nuestros proveedores y contratistas en todo el Perú, promoviendo operaciones seguras, procesos transparentes y estándares de excelencia.
+            </p>
+          </div>
+
           <div className={styles.videoGrid}>
             <div className={styles.videoWrapper}>
               <video
@@ -273,42 +242,31 @@ export default function Home() {
               </video>
             </div>
 
-            <div>
-              <span className={styles.sectionTag}>Nuestros Aliados</span>
-              <h2 className={styles.sectionTitle}>Construimos relaciones de largo plazo</h2>
-              <p className={styles.sectionDesc}>
-                En Solgas valoramos el trabajo conjunto con nuestros proveedores y contratistas en todo el Perú, promoviendo operaciones seguras, procesos transparentes y estándares de excelencia.
-              </p>
-
-              <div className={styles.pillarsList}>
-                <div className={styles.pillarRow}>
-                  <span className={styles.pillarDot} />
-                  <div>
-                    <h4 className={styles.pillarTitle}>Seguridad Operacional y Medio Ambiente</h4>
-                    <p className={styles.pillarText}>
-                      Priorizamos el cuidado de las personas, nuestras instalaciones y el entorno en cada operación.
-                    </p>
-                  </div>
+            <div className={styles.pillarsList}>
+              <div className={styles.pillarRow}>
+                <div>
+                  <h4 className={styles.pillarTitle}>Seguridad Operacional y Medio Ambiente</h4>
+                  <p className={styles.pillarText}>
+                    Priorizamos el cuidado de las personas, nuestras instalaciones y el entorno en cada operación.
+                  </p>
                 </div>
+              </div>
 
-                <div className={styles.pillarRow}>
-                  <span className={styles.pillarDot} />
-                  <div>
-                    <h4 className={styles.pillarTitle}>Transparencia e Igualdad de Oportunidades</h4>
-                    <p className={styles.pillarText}>
-                      Gestionamos licitaciones y cotizaciones de forma digital y trazable a través de Se Negocia.
-                    </p>
-                  </div>
+              <div className={styles.pillarRow}>
+                <div>
+                  <h4 className={styles.pillarTitle}>Transparencia e Igualdad de Oportunidades</h4>
+                  <p className={styles.pillarText}>
+                    Gestionamos licitaciones y cotizaciones de forma digital y trazable a través de Se Negocia.
+                  </p>
                 </div>
+              </div>
 
-                <div className={styles.pillarRow}>
-                  <span className={styles.pillarDot} />
-                  <div>
-                    <h4 className={styles.pillarTitle}>Calidad y Cumplimiento Normativo</h4>
-                    <p className={styles.pillarText}>
-                      Respaldamos la solidez de nuestra cadena de suministro mediante la certificación con Achilles.
-                    </p>
-                  </div>
+              <div className={styles.pillarRow}>
+                <div>
+                  <h4 className={styles.pillarTitle}>Calidad y Cumplimiento Normativo</h4>
+                  <p className={styles.pillarText}>
+                    Respaldamos la solidez de nuestra cadena de suministro mediante la certificación con Achilles.
+                  </p>
                 </div>
               </div>
             </div>
@@ -316,13 +274,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 5. CENTRO DOCUMENTAL CONCISO */}
+      {/* 5. CENTRO DOCUMENTAL MINIMALISTA Y CENTRADO */}
       <section id="documentos" className={styles.docsSection}>
         <div className={styles.sectionContainer}>
-          <div className={styles.sectionHeader}>
-            <span className={styles.sectionTag}>Documentación Oficial</span>
-            <h2 className={styles.sectionTitle}>Guías y formatos descargables</h2>
-            <p className={styles.sectionDesc}>
+          <div className={styles.sectionHeaderCentered}>
+            <h2 className={styles.sectionTitleGray}>Guías y formatos descargables</h2>
+            <p className={styles.sectionSubtitleBlue}>
               Descarga directamente las guías oficiales para nuevos proveedores, ingreso a plantas y gestión de pagos.
             </p>
           </div>
@@ -330,69 +287,80 @@ export default function Home() {
           <div className={styles.docsGrid}>
             <div className={styles.docCard}>
               <div>
-                <span className={styles.docBadge}>PDF · Homologación</span>
+                <div className={styles.docIconCircle}>
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M9 11l3 3L22 4" />
+                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                  </svg>
+                </div>
                 <h3 className={styles.docName}>Requisitos de Homologación Achilles</h3>
-                <p className={styles.docDesc}>
-                  Flujo de registro, tipos de membresía (Member+ y Silver) y matriz de documentos exigidos.
-                </p>
               </div>
               <a
                 href="/downloads/Requisitos_Homologacion_Achilles_Solgas.pdf"
                 download
-                className={styles.docDownloadLink}
+                className={styles.docDownloadBtn}
               >
-                Descargar PDF ↓
+                Descargar
               </a>
             </div>
 
             <div className={styles.docCard}>
               <div>
-                <span className={styles.docBadge}>PDF · Adjudicación</span>
+                <div className={styles.docIconCircle}>
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+                    <rect x="2" y="3" width="20" height="14" rx="2" />
+                    <line x1="8" y1="21" x2="16" y2="21" />
+                    <line x1="12" y1="17" x2="12" y2="21" />
+                  </svg>
+                </div>
                 <h3 className={styles.docName}>Guía Plataforma Se Negocia</h3>
-                <p className={styles.docDesc}>
-                  Pasos detallados para participar en procesos de licitación y solicitudes de cotización.
-                </p>
               </div>
               <a
                 href="/downloads/Guia_Plataforma_Se_Negocia_Solgas.pdf"
                 download
-                className={styles.docDownloadLink}
+                className={styles.docDownloadBtn}
               >
-                Descargar PDF ↓
+                Descargar
               </a>
             </div>
 
             <div className={styles.docCard}>
               <div>
-                <span className={styles.docBadge}>PDF · Seguridad</span>
+                <div className={styles.docIconCircle}>
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <path d="M9 12l2 2 4-4" />
+                  </svg>
+                </div>
                 <h3 className={styles.docName}>Manual Amigable de Ingreso a Plantas</h3>
-                <p className={styles.docDesc}>
-                  Resumen ejecutivo de requisitos de acceso, SCTR, EPP, vehículos y seguridad operacional.
-                </p>
               </div>
               <a
                 href="/downloads/Guia_Amigable_Ingreso_Plantas_Solgas.pdf"
                 download
-                className={styles.docDownloadLink}
+                className={styles.docDownloadBtn}
               >
-                Descargar PDF ↓
+                Descargar
               </a>
             </div>
 
             <div className={styles.docCard}>
               <div>
-                <span className={styles.docBadge}>PDF · Tesorería</span>
+                <div className={styles.docIconCircle}>
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+                    <rect x="3" y="4" width="18" height="18" rx="2" />
+                    <line x1="16" y1="2" x2="16" y2="6" />
+                    <line x1="8" y1="2" x2="8" y2="6" />
+                    <line x1="3" y1="10" x2="21" y2="10" />
+                  </svg>
+                </div>
                 <h3 className={styles.docName}>Calendario de Pagos a Proveedores</h3>
-                <p className={styles.docDesc}>
-                  Buzón oficial de presentación de OC, HE y factura, cortes mensuales y programación de pagos.
-                </p>
               </div>
               <a
                 href="/downloads/Calendario_Pagos_Proveedores_Solgas.pdf"
                 download
-                className={styles.docDownloadLink}
+                className={styles.docDownloadBtn}
               >
-                Descargar PDF ↓
+                Descargar
               </a>
             </div>
           </div>
@@ -417,18 +385,18 @@ export default function Home() {
             <h4 className={styles.footerTitle}>Accesos Directos</h4>
             <ul className={styles.footerList}>
               <li>
-                <button type="button" onClick={() => setActiveModal('nuevo')} style={{ color: 'inherit' }}>
+                <button type="button" onClick={() => setActiveModal('nuevo')}>
                   ¿Quieres ser proveedor Solgas?
                 </button>
               </li>
               <li>
-                <button type="button" onClick={() => setActiveModal('pago')} style={{ color: 'inherit' }}>
-                  Proceso y calendario de pagos
+                <button type="button" onClick={() => setActiveModal('pago')}>
+                  ¿Ya eres proveedor? Proceso de pago
                 </button>
               </li>
               <li>
-                <button type="button" onClick={() => setActiveModal('seguridad')} style={{ color: 'inherit' }}>
-                  Ingreso seguro a nuestras Plantas
+                <button type="button" onClick={() => setActiveModal('seguridad')}>
+                  Ingreso a nuestras Plantas
                 </button>
               </li>
               <li>
@@ -446,7 +414,7 @@ export default function Home() {
               <li>Central Telefónica: (01) 613-3333</li>
               <li>
                 Mesa de Partes Proveedores:{' '}
-                <a href={`mailto:${MESA_PARTES_EMAIL}`} style={{ color: '#FFA726', fontWeight: 600 }}>
+                <a href={`mailto:${MESA_PARTES_EMAIL}`} style={{ color: '#FFA726', fontWeight: 500 }}>
                   {MESA_PARTES_EMAIL}
                 </a>
               </li>
@@ -480,7 +448,7 @@ export default function Home() {
               {/* 1. HOMOLOGACIÓN SOLGAS */}
               <div className={styles.modalStepCard}>
                 <div className={styles.modalStepHeader}>
-                  <span className={`${styles.modalStepBadge} ${styles.modalStepBadgeOrange}`}>1</span>
+                  <span className={styles.modalStepBadge}>1</span>
                   <h4 className={styles.modalStepTitle}>Homologación Solgas</h4>
                 </div>
                 <p className={styles.modalStepText}>
@@ -492,7 +460,7 @@ export default function Home() {
                     download
                     className={styles.modalDownloadBtn}
                   >
-                    Descargar los requisitos (PDF) ↓
+                    Descargar los requisitos
                   </a>
                 </div>
                 <p className={styles.modalMetaNote}>
@@ -515,7 +483,7 @@ export default function Home() {
                     download
                     className={styles.modalDownloadBtn}
                   >
-                    Descárgate los pasos a seguir (PDF) ↓
+                    Descárgate los pasos a seguir
                   </a>
                 </div>
                 <p className={styles.modalMetaNote}>
@@ -538,7 +506,7 @@ export default function Home() {
                     download
                     className={styles.modalDownloadBtn}
                   >
-                    Descargar manual amigable (PDF) ↓
+                    Descargar manual amigable
                   </a>
                   <a
                     href="/downloads/Manual_Contratistas_Solgas_Completo.pdf"
@@ -561,7 +529,7 @@ export default function Home() {
       )}
 
       {/* ====================================================================
-          POP-UP 2: YA ERES PROVEEDOR, CONOCE EL PROCESO DE PAGO
+          POP-UP 2: ¿YA ERES PROVEEDOR? CONOCE EL PROCESO DE PAGO
           ==================================================================== */}
       {activeModal === 'pago' && (
         <div className={styles.modalBackdrop} onClick={() => setActiveModal(null)}>
@@ -569,7 +537,7 @@ export default function Home() {
             <div className={styles.modalHeader}>
               <button type="button" className={styles.modalCloseBtn} onClick={() => setActiveModal(null)} aria-label="Cerrar">✕</button>
               <span className={styles.modalTag}>Proveedores Activos</span>
-              <h3 id="modal-pago-title" className={styles.modalTitle}>Ya eres proveedor, conoce el proceso de pago</h3>
+              <h3 id="modal-pago-title" className={styles.modalTitle}>¿Ya eres proveedor? Conoce el proceso de pago</h3>
               <p className={styles.modalSubtitle}>
                 Presenta tus comprobantes correctamente y revisa las fechas de programación de pagos.
               </p>
@@ -579,7 +547,7 @@ export default function Home() {
               {/* 1. PRESENTACIÓN DE DOCUMENTOS DE PAGO */}
               <div className={styles.modalStepCard}>
                 <div className={styles.modalStepHeader}>
-                  <span className={`${styles.modalStepBadge} ${styles.modalStepBadgeOrange}`}>1</span>
+                  <span className={styles.modalStepBadge}>1</span>
                   <h4 className={styles.modalStepTitle}>Presentación de documentos de pago</h4>
                 </div>
                 <p className={styles.modalStepText}>
@@ -621,7 +589,7 @@ export default function Home() {
                     download
                     className={styles.modalDownloadBtn}
                   >
-                    Descargar calendario de pagos (PDF) ↓
+                    Descargar calendario de pagos
                   </a>
                 </div>
               </div>
@@ -645,7 +613,7 @@ export default function Home() {
             <div className={styles.modalHeader}>
               <button type="button" className={styles.modalCloseBtn} onClick={() => setActiveModal(null)} aria-label="Cerrar">✕</button>
               <span className={styles.modalTag}>Seguridad Operacional · HSE</span>
-              <h3 id="modal-seguridad-title" className={styles.modalTitle}>Ingreso seguro a nuestras Plantas</h3>
+              <h3 id="modal-seguridad-title" className={styles.modalTitle}>Ingreso a nuestras Plantas</h3>
               <p className={styles.modalSubtitle}>
                 Resumen ejecutivo del Manual de Riesgo Operacional para Servicios Contratados (SOL-AYG-GRO-0023).
               </p>
@@ -700,14 +668,14 @@ export default function Home() {
                   download
                   className={styles.modalDownloadBtn}
                 >
-                  Descargar guía amigable (PDF) ↓
+                  Descargar guía amigable
                 </a>
                 <a
                   href="/downloads/Manual_Contratistas_Solgas_Completo.pdf"
                   download
                   className={styles.modalSecondaryBtn}
                 >
-                  Descargar manual técnico completo (243 págs.)
+                  Manual técnico completo (243 págs.)
                 </a>
               </div>
             </div>
@@ -763,14 +731,14 @@ export default function Home() {
                 <div className={styles.miniInfoBox}>
                   <h4>Soporte Plataforma Se Negocia</h4>
                   <p style={{ marginBottom: '8px' }}>Asistencia con usuarios, accesos, cotizaciones y licitaciones.</p>
-                  <p style={{ fontWeight: 800, color: '#0B2265', fontSize: '14.5px' }}>+51 1 709 6357</p>
+                  <p style={{ fontWeight: 500, color: '#0B2265', fontSize: '14.5px' }}>+51 1 709 6357</p>
                 </div>
 
                 <div className={styles.miniInfoBox}>
                   <h4>Soporte Homologación Achilles</h4>
                   <p style={{ marginBottom: '6px' }}>Consultas sobre cuestionario, validación documental y membresías.</p>
-                  <p style={{ fontWeight: 700, color: '#0B2265' }}>help.peru@achilles.com</p>
-                  <p style={{ fontWeight: 700, color: '#FF7900' }}>(51) 01 640-0651</p>
+                  <p style={{ fontWeight: 500, color: '#0B2265' }}>help.peru@achilles.com</p>
+                  <p style={{ fontWeight: 500, color: '#FF7900' }}>(51) 01 640-0651</p>
                 </div>
               </div>
 

@@ -1,6 +1,6 @@
 /* ==========================================================================
-   SOLGAS PORTAL DE PROVEEDORES — DISEÑO CORPORATIVO EN CUADRANTES
-   Referencia: Estilo Corporativo Limpio (Alicorp) + Brandbook Oficial Solgas
+   SOLGAS PORTAL DE PROVEEDORES — LÍNEA GRÁFICA OFICIAL SOLGAS.COM.PE
+   Tipografía delgada, títulos plomos centrados, bajadas azules y recuadros naranjas
    ========================================================================== */
 
 .pageWrapper {
@@ -11,12 +11,12 @@
   color: #1E293B;
 }
 
-/* 1. NAVBAR CORPORATIVA LIMPIA */
+/* 1. NAVBAR CORPORATIVA */
 .navbar {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(255, 255, 255, 0.96);
+  background: rgba(255, 255, 255, 0.97);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid #E2E8F0;
 }
@@ -46,114 +46,93 @@
 
 .brandDivider {
   width: 1px;
-  height: 26px;
+  height: 24px;
   background: #CBD5E1;
 }
 
 .portalLabel {
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 500;
   color: var(--solgas-blue);
-  letter-spacing: 0.4px;
+  letter-spacing: 0.5px;
   text-transform: uppercase;
 }
 
 .navLinks {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 30px;
 }
 
 .navLink {
   font-size: 14px;
-  font-weight: 600;
+  font-weight: 400;
   color: #475569;
   transition: color 0.2s ease;
 }
 
 .navLink:hover {
-  color: var(--solgas-blue);
+  color: var(--solgas-orange);
 }
 
 .navCtaBtn {
   background: var(--solgas-orange);
   color: #FFFFFF;
-  padding: 10px 20px;
+  padding: 9px 22px;
   border-radius: 999px;
   font-size: 13.5px;
-  font-weight: 700;
-  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-  box-shadow: 0 4px 12px rgba(255, 121, 0, 0.22);
+  font-weight: 500;
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
 .navCtaBtn:hover {
   background: var(--solgas-orange-hover);
   transform: translateY(-1px);
-  box-shadow: 0 6px 16px rgba(255, 121, 0, 0.3);
 }
 
-/* 2. HERO CORPORATIVO SOBRIO */
+/* 2. HERO CORPORATIVO SOLGAS (REF: PROPÓSITO SOLGAS) */
 .heroSection {
-  position: relative;
-  background: linear-gradient(125deg, #071746 0%, #0B2265 60%, #15358A 100%);
+  background: linear-gradient(115deg, #071746 0%, #0B2265 65%, #122E7E 100%);
   color: #FFFFFF;
-  padding: 72px 24px 80px;
-  overflow: hidden;
-}
-
-.heroDecorSvg {
-  position: absolute;
-  right: -90px;
-  top: -80px;
-  width: 520px;
-  height: 520px;
-  opacity: 0.14;
-  pointer-events: none;
+  padding: 72px 24px 76px;
 }
 
 .heroContainer {
   max-width: 1360px;
   margin: 0 auto;
-  position: relative;
-  z-index: 2;
-}
-
-.heroEyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  color: #FFE4CC;
-  padding: 5px 14px;
-  border-radius: 999px;
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  margin-bottom: 20px;
 }
 
 .heroTitle {
-  font-size: clamp(32px, 4.2vw, 48px);
-  font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -0.6px;
+  font-size: clamp(34px, 4.2vw, 50px);
+  font-weight: 300;
+  line-height: 1.18;
+  letter-spacing: -0.3px;
+  color: #FFFFFF;
   max-width: 100%;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
-.heroHighlight {
-  color: #FF8C24;
+.heroHighlightItalic {
+  color: var(--solgas-orange);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.heroAccentBar {
+  width: 56px;
+  height: 3px;
+  background: var(--solgas-orange);
+  border-radius: 2px;
+  margin-bottom: 22px;
 }
 
 .heroSubtitle {
-  font-size: 16.5px;
+  font-size: 17px;
   line-height: 1.65;
-  color: #DCE5F5;
+  color: #E2EBF8;
   max-width: 100%;
-  margin-bottom: 30px;
-  font-weight: 400;
+  margin-bottom: 32px;
+  font-weight: 300;
 }
 
 .heroActions {
@@ -162,232 +141,165 @@
   gap: 14px;
 }
 
-.heroBtnPrimary {
+.heroBtnOrange {
   background: var(--solgas-orange);
   color: #FFFFFF;
-  padding: 13px 26px;
-  border-radius: 10px;
+  padding: 12px 26px;
+  border-radius: 999px;
   font-size: 14.5px;
-  font-weight: 700;
+  font-weight: 500;
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  transition: all 0.2s ease;
-  box-shadow: 0 8px 20px rgba(255, 121, 0, 0.28);
+  justify-content: center;
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 6px 18px rgba(255, 121, 0, 0.25);
 }
 
-.heroBtnPrimary:hover {
+.heroBtnOrange:hover {
   background: var(--solgas-orange-hover);
   transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(255, 121, 0, 0.34);
 }
 
-.heroBtnSecondary {
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  color: #FFFFFF;
-  padding: 13px 24px;
-  border-radius: 10px;
-  font-size: 14.5px;
-  font-weight: 600;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  transition: all 0.2s ease;
-}
-
-.heroBtnSecondary:hover {
-  background: rgba(255, 255, 255, 0.2);
-  transform: translateY(-2px);
-}
-
-/* 3. SECCIÓN PRINCIPAL: MÓDULOS EN CUADRANTES (ESTILO ALICORP) */
-.quadrantsSection {
-  background: #F8FAFC;
-  padding: 72px 24px 80px;
-  border-bottom: 1px solid #E2E8F0;
-}
-
+/* ENCABEZADOS DE SECCIÓN (REF SOLGAS.COM.PE: TÍTULO PLOMO DELGADO + BAJADA AZUL CENTRADA) */
 .sectionContainer {
   max-width: 1360px;
   margin: 0 auto;
 }
 
-.sectionHeader {
-  margin-bottom: 42px;
+.sectionHeaderCentered {
+  text-align: center;
   max-width: 100%;
+  margin: 0 auto 44px;
 }
 
-.sectionTag {
-  display: inline-block;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 1.2px;
-  text-transform: uppercase;
-  color: var(--solgas-orange);
-  margin-bottom: 8px;
+.sectionTitleGray {
+  font-size: clamp(28px, 3.2vw, 38px);
+  font-weight: 300;
+  color: #8D96A5;
+  line-height: 1.25;
+  letter-spacing: -0.2px;
+  margin-bottom: 12px;
 }
 
-.sectionTitle {
-  font-size: clamp(26px, 3vw, 34px);
-  font-weight: 800;
+.sectionSubtitleBlue {
+  font-size: 16px;
+  font-weight: 400;
   color: var(--solgas-blue);
-  line-height: 1.2;
-  letter-spacing: -0.4px;
-  margin-bottom: 10px;
+  line-height: 1.6;
+  max-width: 100%;
+  margin: 0 auto;
 }
 
-.sectionDesc {
-  font-size: 15.5px;
-  color: #475569;
-  line-height: 1.6;
+/* 3. SECCIÓN PRINCIPAL: MÓDULOS EN CUADRANTES (RECUADROS NARANJAS) */
+.quadrantsSection {
+  background: #FFFFFF;
+  padding: 72px 24px 80px;
+  border-bottom: 1px solid #F1F5F9;
 }
 
 .quadrantsGrid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
+  gap: 26px;
 }
 
 .quadrantCard {
   position: relative;
   text-align: left;
   background: #FFFFFF;
-  border: 1px solid #E2E8F0;
+  border: 1.5px solid var(--solgas-orange);
   border-radius: 16px;
-  padding: 34px 32px 30px;
+  padding: 32px 32px 28px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 270px;
-  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
-  overflow: hidden;
-  box-shadow: 0 2px 8px rgba(11, 34, 101, 0.04);
-}
-
-.quadrantCard::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 5px;
-  background: var(--solgas-blue);
-  transition: height 0.2s ease;
-}
-
-.quadrantCard.accentOrange::before {
-  background: var(--solgas-orange);
+  min-height: 245px;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+  box-shadow: 0 4px 16px rgba(255, 121, 0, 0.06);
 }
 
 .quadrantCard:hover {
   transform: translateY(-4px);
-  border-color: #CBD5E1;
-  box-shadow: 0 16px 34px rgba(11, 34, 101, 0.1);
+  box-shadow: 0 14px 32px rgba(255, 121, 0, 0.14);
 }
 
 .quadrantTopRow {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
 }
 
 .quadrantIconBox {
-  width: 50px;
-  height: 50px;
+  width: 48px;
+  height: 48px;
   border-radius: 12px;
-  background: #EFF4FF;
-  color: var(--solgas-blue);
+  background: #FFF4EA;
+  color: var(--solgas-orange);
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.accentOrange .quadrantIconBox {
-  background: #FFF3E8;
-  color: var(--solgas-orange);
-}
-
 .quadrantNumber {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.9px;
+  font-size: 11.5px;
+  font-weight: 400;
+  letter-spacing: 0.8px;
   text-transform: uppercase;
-  color: #64748B;
-  background: #F1F5F9;
-  padding: 4px 11px;
-  border-radius: 999px;
+  color: #8D96A5;
 }
 
 .quadrantTitle {
   font-size: 22px;
-  font-weight: 800;
+  font-weight: 400;
   color: var(--solgas-blue);
-  line-height: 1.25;
+  line-height: 1.3;
   margin-bottom: 10px;
 }
 
 .quadrantSummary {
-  font-size: 14.8px;
+  font-size: 15px;
+  font-weight: 300;
   color: #475569;
-  line-height: 1.6;
-  margin-bottom: 20px;
-}
-
-.quadrantHighlights {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 22px;
-}
-
-.quadrantChip {
-  font-size: 12px;
-  font-weight: 600;
-  color: #334155;
-  background: #F8FAFC;
-  border: 1px solid #E2E8F0;
-  padding: 4px 10px;
-  border-radius: 6px;
+  line-height: 1.65;
+  margin-bottom: 24px;
 }
 
 .quadrantFooter {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-top: 16px;
-  border-top: 1px solid #F1F5F9;
+  padding-top: 4px;
 }
 
-.quadrantCtaText {
-  font-size: 14.5px;
-  font-weight: 700;
-  color: var(--solgas-blue);
+.quadrantCtaPill {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  transition: gap 0.2s ease, color 0.2s ease;
+  justify-content: center;
+  background: var(--solgas-orange);
+  color: #FFFFFF;
+  padding: 9px 22px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  transition: background 0.2s ease, transform 0.15s ease;
 }
 
-.accentOrange .quadrantCtaText {
-  color: var(--solgas-orange);
-}
-
-.quadrantCard:hover .quadrantCtaText {
-  gap: 10px;
+.quadrantCard:hover .quadrantCtaPill {
+  background: var(--solgas-orange-hover);
 }
 
 /* 4. SECCIÓN TESTIMONIAL CORPORATIVA (VIDEO OFICIAL) */
 .videoSection {
-  padding: 76px 24px;
-  background: #FFFFFF;
+  padding: 72px 24px 80px;
+  background: #F8FAFC;
   border-bottom: 1px solid #E2E8F0;
 }
 
 .videoGrid {
   display: grid;
-  grid-template-columns: 1.15fr 1fr;
-  gap: 48px;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 44px;
   align-items: center;
 }
 
@@ -395,9 +307,9 @@
   position: relative;
   border-radius: 16px;
   overflow: hidden;
-  background: #071746;
-  box-shadow: 0 14px 32px rgba(11, 34, 101, 0.14);
-  border: 1px solid #E2E8F0;
+  background: #FFFFFF;
+  box-shadow: 0 12px 30px rgba(11, 34, 101, 0.1);
+  border: 1.5px solid #E2E8F0;
 }
 
 .videoPlayer {
@@ -405,122 +317,110 @@
   display: block;
   aspect-ratio: 16 / 9;
   object-fit: cover;
-  background: #000000;
+  background: #FFFFFF;
 }
 
 .pillarsList {
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  margin-top: 24px;
+  gap: 16px;
 }
 
 .pillarRow {
   display: flex;
   align-items: flex-start;
   gap: 14px;
-  padding: 14px 16px;
-  background: #F8FAFC;
-  border: 1px solid #E2E8F0;
+  padding: 18px 20px;
+  background: #FFFFFF;
+  border: 1px solid #FED7AA;
+  border-left: 4px solid var(--solgas-orange);
   border-radius: 12px;
 }
 
-.pillarDot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: var(--solgas-orange);
-  margin-top: 6px;
-  flex-shrink: 0;
-}
-
 .pillarTitle {
-  font-size: 14.5px;
-  font-weight: 700;
+  font-size: 15.5px;
+  font-weight: 500;
   color: var(--solgas-blue);
-  margin-bottom: 2px;
+  margin-bottom: 4px;
 }
 
 .pillarText {
-  font-size: 13.5px;
+  font-size: 14px;
+  font-weight: 300;
   color: #475569;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
-/* 5. CENTRO DOCUMENTAL CONCISO */
+/* 5. CENTRO DOCUMENTAL MINIMALISTA CENTRADO (RECUADROS NARANJAS) */
 .docsSection {
-  padding: 68px 24px 76px;
-  background: #F8FAFC;
+  padding: 72px 24px 84px;
+  background: #FFFFFF;
 }
 
 .docsGrid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
+  gap: 22px;
 }
 
 .docCard {
   background: #FFFFFF;
-  border: 1px solid #E2E8F0;
-  border-radius: 14px;
-  padding: 22px 20px;
+  border: 1.5px solid var(--solgas-orange);
+  border-radius: 16px;
+  padding: 30px 22px 26px;
   display: flex;
   flex-direction: column;
+  align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  text-align: center;
+  gap: 20px;
+  min-height: 225px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 14px rgba(255, 121, 0, 0.05);
 }
 
 .docCard:hover {
-  transform: translateY(-3px);
-  border-color: var(--solgas-blue);
-  box-shadow: 0 10px 24px rgba(11, 34, 101, 0.08);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(255, 121, 0, 0.14);
 }
 
-.docBadge {
-  display: inline-block;
-  font-size: 11px;
-  font-weight: 800;
-  color: #C2410C;
-  background: #FFF7ED;
-  border: 1px solid #FED7AA;
-  padding: 2px 9px;
-  border-radius: 6px;
-  margin-bottom: 10px;
+.docIconCircle {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #FFF4EA;
+  color: var(--solgas-orange);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
 }
 
 .docName {
-  font-size: 15px;
-  font-weight: 700;
+  font-size: 16px;
+  font-weight: 400;
   color: var(--solgas-blue);
-  line-height: 1.35;
-  margin-bottom: 6px;
+  line-height: 1.4;
 }
 
-.docDesc {
-  font-size: 13px;
-  color: #64748B;
-  line-height: 1.5;
-}
-
-.docDownloadLink {
+.docDownloadBtn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  width: 100%;
-  padding: 10px 14px;
-  border-radius: 9px;
-  background: #F1F5F9;
-  color: var(--solgas-blue);
-  font-size: 13px;
-  font-weight: 700;
-  transition: background 0.2s ease, color 0.2s ease;
+  padding: 9px 28px;
+  border-radius: 999px;
+  background: var(--solgas-orange);
+  color: #FFFFFF;
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  transition: background 0.2s ease, transform 0.15s ease;
 }
 
-.docCard:hover .docDownloadLink {
-  background: var(--solgas-blue);
-  color: #FFFFFF;
+.docDownloadBtn:hover {
+  background: var(--solgas-orange-hover);
+  transform: translateY(-1px);
 }
 
 /* 6. FOOTER CORPORATIVO */
@@ -546,14 +446,15 @@
 
 .footerText {
   font-size: 13.5px;
+  font-weight: 300;
   line-height: 1.65;
   color: #94A3B8;
   max-width: 380px;
 }
 
 .footerTitle {
-  font-size: 13.5px;
-  font-weight: 700;
+  font-size: 13px;
+  font-weight: 500;
   color: #FFFFFF;
   text-transform: uppercase;
   letter-spacing: 0.7px;
@@ -566,14 +467,18 @@
   flex-direction: column;
   gap: 9px;
   font-size: 13.5px;
+  font-weight: 300;
 }
 
-.footerList a {
+.footerList a,
+.footerList button {
   color: #CBD5E1;
+  font-weight: 300;
   transition: color 0.2s ease;
 }
 
-.footerList a:hover {
+.footerList a:hover,
+.footerList button:hover {
   color: #FF8C24;
 }
 
@@ -587,6 +492,7 @@
   flex-wrap: wrap;
   gap: 12px;
   font-size: 12.5px;
+  font-weight: 300;
   color: #94A3B8;
 }
 
@@ -645,7 +551,7 @@
   background: rgba(255, 255, 255, 0.14);
   color: #FFFFFF;
   font-size: 16px;
-  font-weight: 700;
+  font-weight: 500;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -658,7 +564,7 @@
 
 .modalTag {
   font-size: 11px;
-  font-weight: 700;
+  font-weight: 500;
   letter-spacing: 1px;
   text-transform: uppercase;
   color: #FFA726;
@@ -668,13 +574,14 @@
 
 .modalTitle {
   font-size: 23px;
-  font-weight: 800;
+  font-weight: 400;
   line-height: 1.25;
   padding-right: 36px;
 }
 
 .modalSubtitle {
   font-size: 14px;
+  font-weight: 300;
   color: #DCE5F5;
   margin-top: 6px;
 }
@@ -687,10 +594,10 @@
 }
 
 .modalStepCard {
-  border: 1px solid #E2E8F0;
+  border: 1px solid #FED7AA;
   border-radius: 14px;
   padding: 20px 22px;
-  background: #F8FAFC;
+  background: #FFFDFB;
 }
 
 .modalStepHeader {
@@ -704,28 +611,25 @@
   width: 30px;
   height: 30px;
   border-radius: 50%;
-  background: var(--solgas-blue);
+  background: var(--solgas-orange);
   color: #FFFFFF;
   font-size: 13.5px;
-  font-weight: 800;
+  font-weight: 500;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
 }
 
-.modalStepBadgeOrange {
-  background: var(--solgas-orange);
-}
-
 .modalStepTitle {
   font-size: 16.5px;
-  font-weight: 800;
+  font-weight: 500;
   color: var(--solgas-blue);
 }
 
 .modalStepText {
   font-size: 14.2px;
+  font-weight: 300;
   color: #334155;
   line-height: 1.6;
   margin-bottom: 14px;
@@ -741,13 +645,14 @@
 .modalDownloadBtn {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  justify-content: center;
   background: var(--solgas-orange);
   color: #FFFFFF;
-  padding: 10px 18px;
-  border-radius: 9px;
-  font-size: 13.5px;
-  font-weight: 700;
+  padding: 10px 22px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
   transition: background 0.2s ease, transform 0.15s ease;
 }
 
@@ -759,30 +664,31 @@
 .modalSecondaryBtn {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  justify-content: center;
   background: #FFFFFF;
-  border: 1px solid #CBD5E1;
-  color: var(--solgas-blue);
-  padding: 9px 15px;
-  border-radius: 9px;
+  border: 1px solid var(--solgas-orange);
+  color: var(--solgas-orange);
+  padding: 9px 18px;
+  border-radius: 999px;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 500;
   transition: all 0.2s ease;
 }
 
 .modalSecondaryBtn:hover {
-  border-color: var(--solgas-blue);
-  background: #EFF4FF;
+  background: #FFF4EA;
 }
 
 .modalMetaNote {
   margin-top: 10px;
   font-size: 12.8px;
+  font-weight: 300;
   color: #64748B;
 }
 
 .modalMetaNote strong {
   color: var(--solgas-blue);
+  font-weight: 500;
 }
 
 .emailHighlightBox {
@@ -792,7 +698,7 @@
   justify-content: space-between;
   gap: 12px;
   background: #FFFFFF;
-  border: 1.5px solid #CBD5E1;
+  border: 1.5px solid #FED7AA;
   border-left: 5px solid var(--solgas-orange);
   border-radius: 10px;
   padding: 14px 16px;
@@ -800,7 +706,7 @@
 
 .emailAddress {
   font-size: 15px;
-  font-weight: 800;
+  font-weight: 500;
   color: var(--solgas-blue);
   word-break: break-all;
 }
@@ -814,10 +720,10 @@
   background: #EFF4FF;
   color: var(--solgas-blue);
   border: 1px solid #BFDBFE;
-  padding: 8px 14px;
-  border-radius: 8px;
-  font-size: 13px;
-  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 500;
   transition: all 0.2s ease;
 }
 
@@ -829,10 +735,10 @@
 .mailtoBtn {
   background: var(--solgas-orange);
   color: #FFFFFF;
-  padding: 8px 14px;
-  border-radius: 8px;
-  font-size: 13px;
-  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 500;
   transition: background 0.2s ease;
 }
 
@@ -840,7 +746,6 @@
   background: var(--solgas-orange-hover);
 }
 
-/* Info Grid inside Safety & Support Modals */
 .miniInfoGrid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -849,23 +754,24 @@
 
 .miniInfoBox {
   background: #FFFFFF;
-  border: 1px solid #E2E8F0;
-  border-radius: 10px;
-  padding: 14px 16px;
+  border: 1px solid #FED7AA;
+  border-radius: 12px;
+  padding: 15px 17px;
 }
 
 .miniInfoBox h4 {
-  font-size: 13.5px;
-  font-weight: 800;
+  font-size: 14px;
+  font-weight: 500;
   color: var(--solgas-blue);
   margin-bottom: 6px;
 }
 
 .miniInfoBox p,
 .miniInfoBox li {
-  font-size: 13px;
+  font-size: 13.2px;
+  font-weight: 300;
   color: #475569;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 .miniInfoBox ul {
@@ -882,10 +788,10 @@
 .modalCloseTextBtn {
   background: #F1F5F9;
   color: #334155;
-  padding: 9px 20px;
-  border-radius: 9px;
+  padding: 9px 22px;
+  border-radius: 999px;
   font-size: 13.5px;
-  font-weight: 700;
+  font-weight: 500;
   transition: background 0.2s ease;
 }
 
@@ -913,7 +819,7 @@
 
 @media (max-width: 600px) {
   .heroSection {
-    padding: 48px 18px 56px;
+    padding: 48px 18px 54px;
   }
   .quadrantsSection,
   .videoSection,
